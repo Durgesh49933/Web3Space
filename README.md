@@ -10,8 +10,9 @@
 - **Pay-per-use access** to premium CryptoTwitter.Space reports  
 - **Auto revenue split** (Host 50%, Curator 30%, Platform 20%)  
 - **MCP integration** for programmatic querying & payments  
-- Future-ready for **AI agent autonomy**  
+- Future-ready for **AI agent autonomy**
 
+ <img width="494" height="217" alt="image" src="https://github.com/user-attachments/assets/fc9ab240-739c-4663-b5a6-72bb28b1db2f" />
 ---
 
 ## 💡 Problem
@@ -34,6 +35,7 @@ MCP Server returns timestamped, curated reports:
 - Automated payout splitting (CDP Wallet)  
 - Composable payment/distribution logic  
 - Structured interaction via MCP  
+<img width="460" height="203" alt="image" src="https://github.com/user-attachments/assets/d7ae81c0-e022-4081-8596-64f86d502fe7" />
 
 ---
 
